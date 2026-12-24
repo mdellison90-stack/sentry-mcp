@@ -124,7 +124,7 @@
     "fflate": "^0.8.3",
     "fossilize": "^0.10.1",
     "hono": "catalog:",
-    "http-cache-semantics": "^4.2.0",
+    "http-cache-semantics": "^4.3.0",
     "ignore": "^7.0.5",
     "ink": "^7.1.0",
     "ink-spinner": "^5.0.0",
